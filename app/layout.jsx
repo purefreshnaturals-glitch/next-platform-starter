@@ -1,11 +1,14 @@
 import '../styles/globals.css';
-import { Footer } from '../components/footer';
-import { Header } from '../components/header';
 
 export const metadata = {
-    title: {
-        template: '%s | Netlify',
-        default: 'Netlify Starter'
+    title: 'Pure Fresh Naturals | Natural Oils, Dry Fruits & Millets',
+    description:
+        '100% Natural Products - Cold Pressed Oils, Premium Dry Fruits & Healthy Millets. Fresh & Quality Guaranteed. BHEL, Telangana.',
+    keywords: 'natural oils, cold pressed oils, dry fruits, millets, groundnut oil, sesame oil, coconut oil, almonds, cashews, walnuts, pistachios, foxtail millet, little millet, kodo millet, barnyard millet, BHEL, Telangana',
+    openGraph: {
+        title: 'Pure Fresh Naturals',
+        description: '100% Natural Products - Cold Pressed Oils, Premium Dry Fruits & Healthy Millets',
+        type: 'website'
     }
 };
 
@@ -14,15 +17,13 @@ export default function RootLayout({ children }) {
         <html lang="en">
             <head>
                 <link rel="icon" href="/favicon.svg" sizes="any" />
+                <link
+                    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+                    rel="stylesheet"
+                />
             </head>
-            <body className="antialiased text-white bg-blue-900">
-                <div className="flex flex-col min-h-screen px-6 bg-noise sm:px-12">
-                    <div className="flex flex-col w-full max-w-5xl mx-auto grow">
-                        <Header />
-                        <main className="grow">{children}</main>
-                        <Footer />
-                    </div>
-                </div>
+            <body className="antialiased bg-white text-gray-800">
+                {children}
             </body>
         </html>
     );
